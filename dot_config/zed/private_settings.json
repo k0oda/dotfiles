@@ -19,21 +19,15 @@
   "show_edit_predictions": true,
   "agent_servers": {
     "claude-acp": {
+      "default_config_options": {
+        "ultracode": false
+      },
       "type": "registry",
     },
   },
   "languages": {
-    "Rust": {
-      "show_edit_predictions": true,
-    },
-    "TypeScript": {
-      "format_on_save": "on",
-    },
-    "HTML": {
-      "format_on_save": "off",
-    },
-    "C": {
-      "format_on_save": "on",
+    "C++": {
+      "tab_size": 2
     },
   },
   "git": {
@@ -103,7 +97,6 @@
   "minimap": {
     "show": "never",
   },
-  "relative_line_numbers": "disabled",
   "auto_signature_help": false,
   "sticky_scroll": {
     "enabled": false,
@@ -186,11 +179,14 @@
     },
   ],
   "edit_predictions": {
+    "codestral": {
+      "model": "codestral-latest"
+    },
     "allow_data_collection": "no",
     "copilot": {
       "enable_next_edit_suggestions": true,
     },
-    "provider": "copilot",
+    "provider": "codestral",
   },
   "prettier": {},
   "agent": {

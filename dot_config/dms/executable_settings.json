@@ -248,10 +248,6 @@
           "enabled": true,
           "keyboardLayoutNameCompactMode": true,
           "keyboardLayoutNameShowIcon": false
-        },
-        {
-          "id": "separator",
-          "enabled": true
         }
       ],
       "spacing": 4,
@@ -300,16 +296,24 @@
           "enabled": true
         },
         {
-          "id": "weather",
-          "enabled": false
-        },
-        {
           "id": "status",
           "enabled": true
         },
         {
           "id": "notifications",
           "enabled": true
+        },
+        {
+          "id": "privacy",
+          "enabled": true
+        },
+        {
+          "id": "workspaces",
+          "enabled": false
+        },
+        {
+          "id": "weather",
+          "enabled": false
         },
         {
           "id": "volume",
@@ -320,15 +324,11 @@
           "enabled": false
         },
         {
-          "id": "workspaces",
+          "id": "tray",
           "enabled": false
         },
         {
-          "id": "privacy",
-          "enabled": true
-        },
-        {
-          "id": "tray",
+          "id": "keyboardLayout",
           "enabled": false
         }
       ],

@@ -15,6 +15,9 @@ hl.on("hyprland.start", function()
 end)
 
 hl.config({
+	general = {
+		allow_tearing = true,
+	},
 	input = {
 		follow_mouse = 2,
 	},
